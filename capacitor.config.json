@@ -1,0 +1,6 @@
+{
+  "appId": "com.nuel.utmequestiva",
+  "appName": "UTME Questiva",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
